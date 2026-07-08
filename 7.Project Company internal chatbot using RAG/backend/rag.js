@@ -1,5 +1,4 @@
-import { indexTheDocument } from "./prepare.js"
+import { indexTheDocument } from "./prepare.js";
 
-
-const filePath = "./cg-internal-docs.pdf"
+const filePath = "./cg-internal-docs.pdf";
 indexTheDocument(filePath);
